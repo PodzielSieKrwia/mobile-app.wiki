@@ -1,0 +1,1 @@
+![](img/mapa-aplikacji.png)
