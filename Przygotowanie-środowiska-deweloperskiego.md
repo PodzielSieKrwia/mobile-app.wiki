@@ -12,4 +12,6 @@ choco install jdk8 android-sdk intellijidea-community -y
 Dodatkowo dla osób bez GITa 
 ```choco install git.install -y```
 
+Android SDK niestety instaluje tylko narzędzia, a nie same SDK. Te trzeba samemu dociagnac uruchamiajac Android SDK Manager. Mozna sie do niego dostac przez Start->Uruchom->android
+
 # Mac
