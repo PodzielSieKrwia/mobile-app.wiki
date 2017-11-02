@@ -9,5 +9,7 @@ Odpalamy cmd.exe z uprawnieniami admina i odpalamy poniższą instrukcję:
 ```
 choco install jdk8 android-sdk intellijidea-community -y
 ```
- 
+Dodatkowo dla osób bez GITa 
+```choco install git.install```
+
 # Mac
