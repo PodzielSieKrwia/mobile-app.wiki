@@ -1,5 +1,6 @@
 # Windows
 1. Instalujemy Chocolatey
+
 Odpalamy cmd.exe z uprawnieniami admina i odpalamy poniższą instrukcję:
 
 `@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"`
@@ -13,5 +14,7 @@ Dodatkowo dla osób bez GITa
 ```choco install git.install -y```
 
 Android SDK niestety instaluje tylko narzędzia, a nie same SDK. Te trzeba samemu dociagnac uruchamiajac Android SDK Manager. Mozna sie do niego dostac przez Start->Uruchom->android
+
+Teraz pozostaje tylko ściągnąć repozytorium z GITa i możemy działać :)
 
 # Mac
