@@ -32,4 +32,4 @@ Teraz pozostaje tylko ściągnąć repozytorium z GITa i możemy działać :)
 # Mac
 
 Follow instractions:
-[React Native](http://facebook.github.io/react-native/docs/getting-started.html#node-python2-jdk)
+[React Native](http://facebook.github.io/react-native/docs/getting-started.html#installing-dependencies)
