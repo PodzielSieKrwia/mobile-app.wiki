@@ -18,10 +18,9 @@ Android SDK niestety instaluje tylko narzędzia, a nie same SDK. Te trzeba samem
 
 Dla naszego projektu ściągamy SDK w wersji TBD
 
-4. React NativeKolejno odpalamy:
+4. React Native
 ```
 npm install -g react-native-cli
-
 ```
 
 Teraz pozostaje tylko ściągnąć repozytorium z GITa i możemy działać :)
