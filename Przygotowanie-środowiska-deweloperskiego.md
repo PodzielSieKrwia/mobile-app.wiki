@@ -16,7 +16,11 @@ Dodatkowo dla osób bez GITa
 3. Ściągamy odpowiednie Android SDK
 Android SDK niestety instaluje tylko narzędzia, a nie same SDK. Te trzeba samemu dociągnąć uruchamiając Android SDK Manager. Można się do niego dostać przez Start->Uruchom->android
 
-Dla naszego projektu ściągamy SDK w wersji <TBD>
+Dla naszego projektu ściągamy SDK w wersji Android 6.0 (API 23)
+* Android SDK
+* Intel x86 Atom_64 System Image
+* Google APIs Intel x86 Atom_64 System Image
+* Google APIs
 
 4. React Native
 ```
