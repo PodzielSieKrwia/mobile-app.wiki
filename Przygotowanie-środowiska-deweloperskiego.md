@@ -22,14 +22,21 @@ Dla naszego projektu ściągamy SDK w wersji Android 6.0 (API 23)
 * Google APIs Intel x86 Atom_64 System Image
 * Google APIs
 
-## 4. React Native
+## 4. Native Script
 ```
-npm install -g react-native-cli
+    npm install -g nativescript
+
 ```
 
-Teraz pozostaje tylko ściągnąć repozytorium z GITa i możemy działać :)
+Teraz pozostaje tylko ściągnąć repozytorium z GITa i odpalamy bedac w katalogu projektu komendy:
 
+```
+    npm install
+
+    tns run android
+
+```
 # Mac
 
 Follow instractions:
-[React Native](http://facebook.github.io/react-native/docs/getting-started.html#installing-dependencies)
+[Native Script](https://docs.nativescript.org/start/quick-setup)
